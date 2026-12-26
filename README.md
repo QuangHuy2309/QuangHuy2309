@@ -87,9 +87,6 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=QuangHuy2309&theme=algolia&background=0d1117&hide_border=true" />
 </div>
-<div align="center">
-  <img alt="github-snake" src="https://raw.githubusercontent.com/QuangHuy2309/QuangHuy2309/output/github-contribution-grid-snake.svg" />
-</div>
 
 ## 🤝 For More Information, Please Check Out or Connect Me Via
 
