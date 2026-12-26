@@ -3,7 +3,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Dancing+Script&size=90&multiline=true&width=720&height=130&lines=Welcome+to+my+profile" alt="Title" />
 </div>
 
-## <div align="center">Hi <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" width="3%"/>, My fullname is Huy Quang Luong <h5> Backend engineer from Vietnam | Java, Spring Boot, Microservices <img src="https://media.giphy.com/media/xBeM3b0G6brQCbR6RB/giphy.gif"  width="3%"></h5></div>
+## <div align="center">Hi 👋, My fullname is Huy Quang Luong <h5> Backend engineer from Vietnam | Java, Spring Boot, Microservices <img src="https://media.giphy.com/media/xBeM3b0G6brQCbR6RB/giphy.gif"  width="3%"></h5></div>
 
 - 🎒 **Software Engineer** at [**FPT Software**](https://fptsoftware.com/) (Jun 2026 - now), on a US automotive-finance platform: upgrading Java microservices to **Java 21** and **Spring Boot 4**, with before/after end-to-end tests to prove they behave the same
 
@@ -81,42 +81,25 @@
 ## 🌟 About Some Stats
 
 <div align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=QuangHuy2309&layout=compact&show_icon=true&theme=algolia" alt="QuangHuy2309-langs"/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/?username=QuangHuy2309&layout=compact&show_icon=true&theme=algolia" alt="QuangHuy2309-stats"/>
+  <img height="150em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=QuangHuy2309&theme=algolia" alt="QuangHuy2309-langs"/>
+  <img height="150em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=QuangHuy2309&theme=algolia" alt="QuangHuy2309-stats"/>
 </div>
 <div align="center">
-  <img src="http://github-readme-streak-stats.herokuapp.com?user=QuangHuy2309&theme=algolia&background=0d1117&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=QuangHuy2309&theme=algolia&background=0d1117&hide_border=true" />
 </div>
 <div align="center">
-  <picture>
-    ![Snake animation](https://github.com/QuangHuy2309/QuangHuy2309/blob/output/github-contribution-grid-snake.svg)
-    <img alt="github-snake" src="https://raw.githubusercontent.com/QuangHuy2309/QuangHuy2309/abdd6f1f216e501a84bb739f67799da11d93f7ee/github-snake.svg" />
-  </picture>
+  <img alt="github-snake" src="https://raw.githubusercontent.com/QuangHuy2309/QuangHuy2309/output/github-contribution-grid-snake.svg" />
 </div>
 
-## <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="5%"> For More Information, Please Check Out or Connect Me Via
+## 🤝 For More Information, Please Check Out or Connect Me Via
 
 <p align="center">
-  <a href="mailto:lqhuy2309@gmail.com" >
-    <img align="center" alt="QuangHuy2309 | Gmail" width="26px" src="https://github.com/SatYu26/SatYu26/blob/master/Assets/Gmail.svg" />
-  </a> &nbsp;&nbsp;
-  
-  <a href="https://www.linkedin.com/in/luong-quang-huy/" target="_blank">
-    <img align="center" alt="QuangHuy2309 | Linkedin" width="24px" src="https://github.com/SatYu26/SatYu26/blob/master/Assets/Linkedin.svg" />
-  </a> &nbsp;&nbsp;
-  
-  <a href="https://www.facebook.com/supbored/" target="_blank">
-      <img align="center" alt="QuangHuy2309 | Facebook" width="24px" src="https://upload.wikimedia.org/wikipedia/en/thumb/0/04/Facebook_f_logo_%282021%29.svg/100px-Facebook_f_logo_%282021%29.svg.png" />
-  </a> &nbsp;&nbsp;
-  
-  <a href="https://www.instagram.com/hi_immal/" target="_blank">
-    <img align="center" alt="hi_immal | Instagram" width="24px" src="https://github.com/SatYu26/SatYu26/blob/master/Assets/Instagram.svg" />
-  </a> &nbsp;&nbsp;
-  
-  <a href="https://www.youtube.com/@LeHoangNhatLam" target="_blank">
-    <img align="center" alt="LeHoangNhatLam | Youtube" width="32px" src="https://icon-library.com/images/youtube-video-icon-png/youtube-video-icon-png-29.jpg" />
-  </a> &nbsp;&nbsp;
-<p> 
+  <a href="mailto:lqhuy2309@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/luong-quang-huy/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.facebook.com/supbored/"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="https://www.instagram.com/hi_immal/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.youtube.com/@LeHoangNhatLam"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+</p>
 
 <div align="center">
   :heart_eyes: Thanks for watching my profile! Have a nice day! :wink: <br/>
